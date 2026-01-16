@@ -2,7 +2,7 @@
 
 This repository contains the mobile component of the Hoen Scanner project, a travel itinerary application built for Android using the **Skyscanner Backpack UI library**.
 
-## 📱 Project Overview
+## Project Overview
 The goal of this task was to create a visually appealing and functional flight itinerary screen. The app displays real-time flight data in a structured, mobile-first format.
 
 ### Key Features:
